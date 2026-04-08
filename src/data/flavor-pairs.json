@@ -1,0 +1,116 @@
+{
+  "easy": [
+    {
+      "id": "pb-jelly",
+      "a": "🥜 Peanut Butter",
+      "b": "🍇 Jelly",
+      "whyTheyPair": "Salt and sweet — the peanut butter's richness is cut by the fruity sweetness of jelly. An American classic for a reason."
+    },
+    {
+      "id": "bacon-eggs",
+      "a": "🥓 Bacon",
+      "b": "🥚 Eggs",
+      "whyTheyPair": "Smoky, fatty bacon and creamy eggs share savory umami and fat, making each taste more itself."
+    },
+    {
+      "id": "lemon-honey",
+      "a": "🍋 Lemon",
+      "b": "🍯 Honey",
+      "whyTheyPair": "Honey's sweetness tames lemon's sharpness, while the acid keeps honey from being cloying. Balance."
+    },
+    {
+      "id": "tomato-basil",
+      "a": "🍅 Tomato",
+      "b": "🌿 Basil",
+      "whyTheyPair": "Both share a compound called linalool that creates a natural harmony. Italian cooking discovered this centuries ago."
+    },
+    {
+      "id": "apple-cinnamon",
+      "a": "🍎 Apple",
+      "b": "🟤 Cinnamon",
+      "whyTheyPair": "Cinnamon's warmth amplifies apple's sweetness and suppresses any bitterness. A spice that makes fruit taste more like itself."
+    },
+    {
+      "id": "cheese-wine",
+      "a": "🧀 Cheese",
+      "b": "🍷 Red Wine",
+      "whyTheyPair": "Tannins in wine bind to proteins in cheese, cleansing the palate. Each sip prepares you for the next bite."
+    }
+  ],
+  "medium": [
+    {
+      "id": "miso-caramel",
+      "a": "🍜 Miso",
+      "b": "🍮 Caramel",
+      "whyTheyPair": "Both result from the Maillard reaction — miso from fermentation, caramel from heat. They share deep roasted, nutty, sweet notes."
+    },
+    {
+      "id": "chocolate-chili",
+      "a": "🍫 Dark Chocolate",
+      "b": "🌶️ Chili",
+      "whyTheyPair": "Capsaicin triggers heat receptors; chocolate triggers pleasure — together they create an addictive contradiction the Aztecs knew well."
+    },
+    {
+      "id": "anchovy-butter",
+      "a": "🐟 Anchovy",
+      "b": "🧈 Butter",
+      "whyTheyPair": "Anchovy dissolves into fat, surrendering its fishiness and becoming pure umami. Butter carries that flavor throughout a dish."
+    },
+    {
+      "id": "coffee-cardamom",
+      "a": "☕ Coffee",
+      "b": "🫚 Cardamom",
+      "whyTheyPair": "Cardamom shares aromatic compounds with coffee. Together they create a layered, floral bitterness found in Middle Eastern coffee traditions."
+    },
+    {
+      "id": "lamb-mint",
+      "a": "🍖 Lamb",
+      "b": "🌱 Mint",
+      "whyTheyPair": "Mint's menthol cuts through lamb's richness and neutralizes its gamey aroma compounds — a British Sunday roast truth."
+    },
+    {
+      "id": "vanilla-black-pepper",
+      "a": "🌸 Vanilla",
+      "b": "🫙 Black Pepper",
+      "whyTheyPair": "Piperine in black pepper enhances perception of vanilla's volatile aroma compounds — the spice makes the sweetness bloom."
+    }
+  ],
+  "hard": [
+    {
+      "id": "strawberry-balsamic",
+      "a": "🍓 Strawberry",
+      "b": "🫙 Balsamic Vinegar",
+      "whyTheyPair": "Both contain furanones — shared flavor molecules that intensify each other. The acid amplifies strawberry's sweetness."
+    },
+    {
+      "id": "oyster-kiwi",
+      "a": "🦪 Oyster",
+      "b": "🥝 Kiwi",
+      "whyTheyPair": "Kiwi's acidity and enzymes break down oyster's slippery texture on the palate while amplifying its oceanic brine."
+    },
+    {
+      "id": "pineapple-cheese",
+      "a": "🍍 Pineapple",
+      "b": "🧀 Blue Cheese",
+      "whyTheyPair": "Pineapple's acidity and tropical esters contrast with blue cheese's creamy funk — the battle is what makes it interesting."
+    },
+    {
+      "id": "watermelon-feta",
+      "a": "🍉 Watermelon",
+      "b": "🧀 Feta Cheese",
+      "whyTheyPair": "Salt brings out watermelon's sweetness while the fat in feta carries its refreshing juice flavor longer on the palate."
+    },
+    {
+      "id": "liver-apple",
+      "a": "🫀 Chicken Liver",
+      "b": "🍏 Green Apple",
+      "whyTheyPair": "Apple's malic acid cuts through liver's iron-rich intensity, and its sweetness provides relief from the mineral depth."
+    },
+    {
+      "id": "sardine-dark-chocolate",
+      "a": "🐠 Sardine",
+      "b": "🍫 Dark Chocolate",
+      "whyTheyPair": "Both are extraordinarily rich in umami. The roasted bitterness of chocolate redirects your palate away from fishiness toward depth."
+    }
+  ]
+}

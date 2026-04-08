@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "answer": "Pizza",
+    "alternateNames": ["pizza pie", "pie"],
+    "clues": [
+      "This dish was once sold by street vendors in Naples who needed a portable, filling meal for the working poor.",
+      "It travels in a flat, round box and arrives at your door in under 30 minutes — if luck is on your side.",
+      "A culinary canvas: tomato is the paint, cheese is the primer, toppings tell the story.",
+      "Dough spun in the air, an act of theater as much as cooking.",
+      "Round, cheesy, and baked in a very hot oven — possibly the world's most loved flatbread."
+    ]
+  },
+  {
+    "id": 2,
+    "answer": "Sushi",
+    "alternateNames": ["sushi roll", "nigiri", "maki"],
+    "clues": [
+      "Its origins lie not in Japan but in Southeast Asia, where fish was fermented with rice to preserve it for months.",
+      "The vinegared rice is so important, masters spend years perfecting its seasoning alone.",
+      "Cold, precise, and often eaten in two bites — restraint is built into its design.",
+      "A tiny pillow of rice cradling something from the sea, crowned in wasabi.",
+      "Japan's most famous edible art form, served in restaurants where the chef stands inches from you."
+    ]
+  },
+  {
+    "id": 3,
+    "answer": "Tacos",
+    "alternateNames": ["taco"],
+    "clues": [
+      "Mexican silver miners are said to have invented the word for this dish, which referred to the paper they wrapped gunpowder in.",
+      "Its genius is architectural: a folded vessel that carries anything from braised beef to crispy fish.",
+      "Tuesday has been claimed in its honor across North America.",
+      "Corn or wheat tortilla, protein, salsa — a trifecta of texture and heat.",
+      "Handheld, dripping, and beloved across every continent — the world's most democratic street food."
+    ]
+  },
+  {
+    "id": 4,
+    "answer": "Ramen",
+    "alternateNames": ["ramen noodles", "noodle soup"],
+    "clues": [
+      "It arrived in Japan from China in the late 1800s and was reinvented so completely it became a new dish entirely.",
+      "After World War II, it fed a nation: cheap, nourishing, and sold from street carts.",
+      "Its broth can simmer for 18 hours — pork bones surrendering their collagen to the pot.",
+      "Springy noodles coiled in a bowl of umami: soft egg, nori, bamboo shoots surrounding them.",
+      "Japan's most comforting noodle soup, the subject of pilgrimages, documentaries, and cult loyalty."
+    ]
+  },
+  {
+    "id": 5,
+    "answer": "Croissant",
+    "alternateNames": ["croissants"],
+    "clues": [
+      "Despite its French identity, this pastry was born in Vienna — the crescent shape celebrating a military victory over the Ottomans.",
+      "It requires 27 to 729 layers of butter and dough, folded through a process called lamination.",
+      "Fresh from the oven, it crackles like parchment paper when you squeeze it.",
+      "Curved like a new moon, golden, flaky, and best eaten immediately with nothing but your hands.",
+      "France's most iconic breakfast pastry — the one thing the whole world envies about Parisian mornings."
+    ]
+  },
+  {
+    "id": 6,
+    "answer": "Curry",
+    "alternateNames": ["curry dish", "indian curry"],
+    "clues": [
+      "The word is likely a British corruption of 'kari,' a Tamil word for sauce — a misunderstanding that became a cuisine.",
+      "Its spice blend can contain over 20 ingredients, each region's version as distinct as a fingerprint.",
+      "It traveled with traders and colonizers until it became the national dish of Britain, the UK's most-ordered takeaway.",
+      "Aromatic and slow-cooked, it stains everything it touches a vivid gold.",
+      "A warming, spiced stew served over rice — beloved from Mumbai to Manchester."
+    ]
+  },
+  {
+    "id": 7,
+    "answer": "Paella",
+    "alternateNames": ["paella valenciana"],
+    "clues": [
+      "It originated as a humble farmhand meal in Valencia — rice, rabbit, snails, and whatever vegetables were growing nearby.",
+      "The pan it's cooked in is so essential the dish was named after it: 'paella' means pan in Valencian.",
+      "Socarrat — the crispy scorched rice at the bottom — is considered the greatest reward.",
+      "Saffron dyes the rice a deep sunset gold; seafood or meat nestled between the grains.",
+      "Spain's most celebrated rice dish, cooked over open flame in a shallow wide pan."
+    ]
+  },
+  {
+    "id": 8,
+    "answer": "Dumplings",
+    "alternateNames": ["dumpling", "gyoza", "potstickers", "dim sum"],
+    "clues": [
+      "Across cultures, the impulse is universal: wrap something delicious in dough, then cook it.",
+      "A Chinese legend says a physician invented them to warm the frozen ears of villagers during winter.",
+      "They can be boiled, steamed, pan-fried, or deep-fried — each method transforming the same parcel completely.",
+      "Pleated at the top like a tiny purse, or crimped at the edge like a crescent moon.",
+      "Small filled pockets of dough — beloved from China to Poland to Georgia — comfort food in every language."
+    ]
+  },
+  {
+    "id": 9,
+    "answer": "Tiramisu",
+    "alternateNames": ["tiramisu cake"],
+    "clues": [
+      "Its name translates as 'pick me up' — a fitting description for a dessert built on espresso and sugar.",
+      "Invented in the Veneto region of Italy in the 1960s, its exact origin is still disputed between two restaurants.",
+      "Ladyfinger biscuits are soaked until they teeter on the edge of collapse without falling apart.",
+      "Layers of mascarpone cream and coffee-soaked biscuits, dusted with cocoa like a first frost.",
+      "Italy's most famous no-bake dessert — creamy, bitter, sweet, and completely irresistible."
+    ]
+  },
+  {
+    "id": 10,
+    "answer": "Pad Thai",
+    "alternateNames": ["pad thai noodles", "phat thai"],
+    "clues": [
+      "Thailand's government promoted it as a national dish in the 1930s to unify the country and reduce rice consumption.",
+      "The noodles used are rice noodles — wide, flat, and prone to clumping if you pause too long.",
+      "Tamarind gives it its distinctive sweet-sour backbone; fish sauce adds the funk.",
+      "A wok-charred tangle of noodles, egg, shrimp or tofu, peanuts, and lime.",
+      "Thailand's most exported noodle dish — the first thing most people order at a Thai restaurant."
+    ]
+  },
+  {
+    "id": 11,
+    "answer": "Burritos",
+    "alternateNames": ["burrito", "mission burrito"],
+    "clues": [
+      "The word means 'little donkey' in Spanish — the exact connection to the food remains gloriously unexplained.",
+      "The Mission-style version was born in San Francisco in the 1960s, famously larger than a human fist.",
+      "Its architecture depends on the tortilla-fold: a precise sequence of tucks that prevents catastrophic failure.",
+      "Rice, beans, cheese, meat, salsa, guacamole — a complete meal sealed inside a flour tortilla.",
+      "A massive, foil-wrapped cylinder of Mexican-American comfort food."
+    ]
+  },
+  {
+    "id": 12,
+    "answer": "Falafel",
+    "alternateNames": ["falafel balls", "ta'amia"],
+    "clues": [
+      "Its origins are contested between Lebanon, Egypt, and Israel — each claims it as their own ancient food.",
+      "Made from ground chickpeas or fava beans mixed with herbs and spices, then fried until crisp.",
+      "It became a symbol of Middle Eastern street food culture and one of the earliest fast foods.",
+      "Crispy and green on the inside from herbs, tucked into pita with tahini and pickles.",
+      "Golden, crunchy chickpea fritters served in a pita — beloved across the Middle East and beyond."
+    ]
+  },
+  {
+    "id": 13,
+    "answer": "Miso Soup",
+    "alternateNames": ["miso", "misoshiru"],
+    "clues": [
+      "It has been served at Japanese breakfast tables for over 1,000 years, brewed from fermented soybean paste.",
+      "The paste is the result of months or years of fermentation, developing a complex, living flavor.",
+      "It comes in red, white, and mixed varieties — each with its own depth and season.",
+      "Cubes of silken tofu and wisps of wakame seaweed float in the warm, amber broth.",
+      "Japan's daily ritual soup — simple, restorative, and served alongside almost every meal."
+    ]
+  },
+  {
+    "id": 14,
+    "answer": "Cheesecake",
+    "alternateNames": ["cheese cake", "new york cheesecake"],
+    "clues": [
+      "Ancient Greeks served a version of it to athletes at the first Olympic Games as an energy source.",
+      "New York's version — dense, creamy, barely sweetened — was popularized by Jewish bakeries in the early 1900s.",
+      "It exists in a culinary gray zone: technically a custard, often called a cake, never a pie.",
+      "A dense cream cheese filling poured over a crushed cookie crust, chilled until it sets.",
+      "Rich, tangy, smooth — America's most beloved dessert hiding in plain sight as a cake."
+    ]
+  },
+  {
+    "id": 15,
+    "answer": "Hummus",
+    "alternateNames": ["houmous", "hommus"],
+    "clues": [
+      "The word simply means 'chickpeas' in Arabic — the full name, hummus bi tahini, describes the full dish.",
+      "It predates written history; ancient Egyptians, Romans, and Ottomans all left records of something similar.",
+      "Its texture depends on a secret: peeling every single chickpea before blending.",
+      "Pale, silky, pooled with olive oil and dusted with paprika — often served warm.",
+      "Creamy chickpea dip from the Middle East — a staple on every mezze table."
+    ]
+  },
+  {
+    "id": 16,
+    "answer": "Fried Chicken",
+    "alternateNames": ["crispy fried chicken", "southern fried chicken"],
+    "clues": [
+      "Its roots are tangled between West African and Scottish culinary traditions meeting in the American South.",
+      "The first KFC opened in 1952, but home cooks had been perfecting this dish in cast iron pans for centuries.",
+      "A brine or buttermilk bath is the key — tenderizing the meat before it ever touches the hot oil.",
+      "Crackling golden crust, juicy meat underneath — the contrast is the whole point.",
+      "Crispy, salty, deeply satisfying — the world's most universally craved fried food."
+    ]
+  },
+  {
+    "id": 17,
+    "answer": "Baklava",
+    "alternateNames": ["baklawa"],
+    "clues": [
+      "It was perfected in the kitchens of the Ottoman palace, where bakers reportedly created the finest versions for the sultan.",
+      "Paper-thin sheets of pastry are layered 33 times, each one brushed with melted butter.",
+      "Pistachios, walnuts, or hazelnuts are ground and packed between the layers.",
+      "Hot syrup poured over the pastry the moment it leaves the oven — the sizzle is part of the ritual.",
+      "A diamond-cut pastry, sticky with honey and syrup, layered with nuts and phyllo dough."
+    ]
+  },
+  {
+    "id": 18,
+    "answer": "Ceviche",
+    "alternateNames": ["seviche", "cebiche"],
+    "clues": [
+      "It was made by pre-Columbian cultures along the Peruvian coast using tumbo fruit juice long before Spanish contact.",
+      "The acid in citrus juice 'cooks' the fish through denaturation — no heat required.",
+      "The Peruvian version uses tiger's milk: the leftover citrus-fish marinade, sometimes drunk as a cure for hangovers.",
+      "Raw fish cured in lime juice, tossed with onion, chili, and cilantro.",
+      "Peru's national dish — bright, acidic, and refreshing, ready in minutes if you're not counting the marination."
+    ]
+  },
+  {
+    "id": 19,
+    "answer": "Shakshuka",
+    "alternateNames": ["shakshouka", "eggs in purgatory"],
+    "clues": [
+      "Despite its association with Israeli cuisine, it likely originated in North Africa — Tunisia, Libya, or Morocco.",
+      "The name may derive from an Arabic word meaning 'all mixed up' — an honest description.",
+      "It has become the defining dish of Tel Aviv brunch culture and spread globally in the 2010s.",
+      "Eggs poached directly in a spiced tomato and pepper sauce, the yolks left runny.",
+      "A one-pan egg dish from the Middle East: eggs nestled in a bubbling red tomato sauce."
+    ]
+  },
+  {
+    "id": 20,
+    "answer": "Pho",
+    "alternateNames": ["pho bo", "pho soup", "Vietnamese noodle soup"],
+    "clues": [
+      "It emerged in northern Vietnam in the early 20th century, likely influenced by French pot-au-feu and Chinese beef noodles.",
+      "The broth is everything: charred ginger and onion, star anise, cinnamon, cloves — simmered for hours.",
+      "It became Vietnam's national dish in diaspora first — spread through refugee communities across the world.",
+      "Thin rice noodles in a clear, deep broth, served with raw beef slices that cook as they're swirled in.",
+      "Vietnam's beloved noodle soup — aromatic, complex, and always served with a platter of fresh herbs."
+    ]
+  },
+  {
+    "id": 21,
+    "answer": "Bibimbap",
+    "alternateNames": ["korean rice bowl", "dolsot bibimbap"],
+    "clues": [
+      "Its name literally means 'mixed rice' — the mixing is done at the table, right before eating.",
+      "Traditionally eaten on New Year's Eve in Korea to use up all the remaining side dishes in the house.",
+      "The dolsot version arrives in a sizzling stone bowl — the rice crisps at the bottom like paella's socarrat.",
+      "A rainbow of seasoned vegetables arranged over white rice, with a raw egg in the center.",
+      "Korea's iconic rice bowl — colorful, nutritious, mixed with gochujang before eating."
+    ]
+  },
+  {
+    "id": 22,
+    "answer": "Crème Brûlée",
+    "alternateNames": ["creme brulee", "burnt cream"],
+    "clues": [
+      "The earliest known recipe appears in a 1691 French cookbook, though the English claim it was invented at Cambridge.",
+      "The critical moment is the torch: too little and the sugar pools; too much and it burns bitter.",
+      "The sound — the tap of a spoon cracking through the glass-hard sugar surface — is part of its pleasure.",
+      "Silky vanilla custard beneath a thin, caramelized sugar crust that shatters when tapped.",
+      "France's most theatrical dessert: custard torched tableside until its top becomes brittle caramel."
+    ]
+  },
+  {
+    "id": 23,
+    "answer": "Risotto",
+    "alternateNames": ["risotto dish"],
+    "clues": [
+      "It demands constant attention — you cannot walk away from the pan, the starch requires coaxing.",
+      "Arborio, Carnaroli, or Vialone Nano rice are the only acceptable grains — their starch creates the creaminess.",
+      "The final step, 'mantecatura,' involves butter and cheese stirred in off-heat to create a velvet emulsion.",
+      "Creamy Italian rice dish made by slowly adding stock, stirring until each ladle is absorbed.",
+      "Northern Italy's luxurious rice dish — laboriously stirred, finished with Parmesan and butter."
+    ]
+  },
+  {
+    "id": 24,
+    "answer": "Gyros",
+    "alternateNames": ["gyro", "greek gyros", "souvlaki wrap"],
+    "clues": [
+      "The spinning meat concept was likely borrowed from Turkish döner kebab but transformed into something distinctly Greek.",
+      "The vertical spit was invented in the 1950s in Bursa, Turkey, then migrated to Greece where gyros were born.",
+      "Tzatziki — cool cucumber, yogurt, and garlic sauce — is its essential partner.",
+      "Shaved meat from a rotating spit, wrapped in warm pita with tomato, onion, and tzatziki.",
+      "Greece's most iconic street food: meat carved from a vertical rotisserie and stuffed into pita bread."
+    ]
+  },
+  {
+    "id": 25,
+    "answer": "Churros",
+    "alternateNames": ["churro"],
+    "clues": [
+      "Legend says Spanish shepherds invented them when they couldn't access bakeries in mountain pastures — simple dough, fire, and a pan.",
+      "They were brought to Latin America by colonizers and transformed into an entirely different tradition there.",
+      "In Madrid, the ritual is sacred: churros with thick hot chocolate for dunking at churrerías, served at midnight.",
+      "Long, ridged, fried dough sticks rolled in cinnamon sugar.",
+      "Spain and Latin America's beloved fried pastry — crispy outside, soft inside, served with chocolate sauce."
+    ]
+  },
+  {
+    "id": 26,
+    "answer": "Gnocchi",
+    "alternateNames": ["potato gnocchi", "gnochi"],
+    "clues": [
+      "Romans wrote about something similar as early as the 1st century — the potato version only arrived after Columbus brought the tuber to Europe.",
+      "The lightest gnocchi require the absolute minimum of flour — just enough to hold them together.",
+      "They're done when they float to the surface of the boiling water, a moment of small triumph.",
+      "Soft potato dumplings, ridged by a fork or a wooden board, tossed in sauce.",
+      "Italy's pillowy potato dumplings — served with pesto, tomato, or brown butter and sage."
+    ]
+  },
+  {
+    "id": 27,
+    "answer": "Peking Duck",
+    "alternateNames": ["beijing duck", "roasted duck"],
+    "clues": [
+      "It was a dish of imperial China, first recorded during the Yuan Dynasty when it was reserved for the royal court.",
+      "The preparation can take 3 days: the duck is inflated with air, hung to dry, and lacquered with malt syrup.",
+      "The skin must shatter when bitten — if it bends, the preparation has failed.",
+      "Crispy lacquered skin carved tableside, wrapped in thin pancakes with scallion and hoisin.",
+      "China's most ceremonial dish — roasted duck with crackling skin, served in Mandarin pancakes."
+    ]
+  },
+  {
+    "id": 28,
+    "answer": "Empanadas",
+    "alternateNames": ["empanada"],
+    "clues": [
+      "Their name comes from the Spanish 'empanar' — to coat in bread — a technique brought from Galicia to the Americas.",
+      "Every Latin American country has its own version: Argentina's are beef and olive, Colombia's are cheese, Chile's are raisin-studded.",
+      "They were the original portable meal — stuffed, sealed, baked or fried, eaten while walking.",
+      "A half-moon of pastry crimped shut around a savory filling, then baked or fried golden.",
+      "Latin America's beloved stuffed pastry — handheld, savory, filled with meat, cheese, or vegetables."
+    ]
+  },
+  {
+    "id": 29,
+    "answer": "Tom Yum",
+    "alternateNames": ["tom yam", "tom yum soup", "tom yum goong"],
+    "clues": [
+      "Its name translates directly: 'tom' means boiling, 'yum' means spiced salad — a boiled spiced salad in liquid form.",
+      "Lemongrass, galangal, kaffir lime leaves, and Thai chilies are its aromatic spine — none of them are eaten.",
+      "It balances five of the six tastes recognized in Thai cuisine simultaneously: sour, spicy, salty, sweet, and umami.",
+      "A clear, intensely flavored broth with shrimp and mushrooms, sour with lime and fragrant with herbs.",
+      "Thailand's fiery, sour, aromatic soup — one of the most distinctive flavors in all of Southeast Asian cooking."
+    ]
+  },
+  {
+    "id": 30,
+    "answer": "Stroopwafel",
+    "alternateNames": ["stroopwafels", "syrup waffle", "dutch waffle"],
+    "clues": [
+      "Invented in Gouda, Netherlands in the early 1800s by a baker using leftover crumbs and syrup.",
+      "The correct way to eat one is balanced on a coffee cup — the steam softens the caramel inside.",
+      "Two thin waffle cookies sandwiched around a caramel syrup that stays chewy at room temperature.",
+      "A Dutch round cookie the size of a coffee cup, sold at every train station in the Netherlands.",
+      "The Netherlands' most beloved cookie: two thin waffles glued together with a layer of sticky caramel syrup."
+    ]
+  }
+]

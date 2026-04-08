@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fruit-veg",
+    "name": "Fruit or Vegetable?",
+    "categories": ["🍎 Fruit", "🥦 Vegetable"],
+    "ingredients": [
+      { "emoji": "🍅", "name": "Tomato", "category": 0, "isTricky": true, "funFact": "Botanically a fruit, culinarily a vegetable. The US Supreme Court ruled it a vegetable in 1893." },
+      { "emoji": "🥑", "name": "Avocado", "category": 0, "isTricky": true, "funFact": "A berry! The world's largest berry, technically speaking." },
+      { "emoji": "🫑", "name": "Bell Pepper", "category": 0, "isTricky": true, "funFact": "Also a fruit — it develops from a flower and contains seeds." },
+      { "emoji": "🥒", "name": "Cucumber", "category": 0, "isTricky": true, "funFact": "Cucumbers are fruits! They belong to the same family as melons." },
+      { "emoji": "🌽", "name": "Corn", "category": 0, "isTricky": true, "funFact": "A grain AND a fruit — each kernel is a separate fruit on the cob." },
+      { "emoji": "🍇", "name": "Grapes", "category": 0, "isTricky": false, "funFact": "Each grape is botanically a berry. A raisin is just a grape with its water removed." },
+      { "emoji": "🍊", "name": "Orange", "category": 0, "isTricky": false, "funFact": "Oranges are a hybrid of mandarin and pomelo. They've never existed in the wild." },
+      { "emoji": "🥕", "name": "Carrot", "category": 1, "isTricky": false, "funFact": "We eat the taproot. Original carrots were purple — orange was bred by Dutch farmers in the 17th century." },
+      { "emoji": "🧅", "name": "Onion", "category": 1, "isTricky": false, "funFact": "Cutting an onion releases a gas that forms sulfuric acid when it reaches your eye." },
+      { "emoji": "🥦", "name": "Broccoli", "category": 1, "isTricky": false, "funFact": "We eat the flower heads before they bloom. Let broccoli grow and it makes yellow flowers." },
+      { "emoji": "🍠", "name": "Sweet Potato", "category": 1, "isTricky": false, "funFact": "Not related to regular potatoes at all — it's in the morning glory family." },
+      { "emoji": "🧄", "name": "Garlic", "category": 1, "isTricky": false, "funFact": "A single clove planted in fall will grow an entire head by summer." },
+      { "emoji": "🥬", "name": "Lettuce", "category": 1, "isTricky": false, "funFact": "Lettuce is 96% water. It was first cultivated in ancient Egypt over 4,500 years ago." },
+      { "emoji": "🫛", "name": "Snap Peas", "category": 1, "isTricky": true, "funFact": "Actually a fruit by botany — but call them vegetables at the dinner table and nobody fights." },
+      { "emoji": "🍆", "name": "Eggplant", "category": 0, "isTricky": true, "funFact": "A berry! One of the few berries that's always cooked. Raw eggplant is mildly toxic." }
+    ]
+  },
+  {
+    "id": "protein-carb",
+    "name": "Protein or Carb?",
+    "categories": ["💪 Protein", "🍞 Carb"],
+    "ingredients": [
+      { "emoji": "🥚", "name": "Egg", "category": 0, "isTricky": false, "funFact": "Eggs contain all 9 essential amino acids — one of the most complete proteins in existence." },
+      { "emoji": "🐟", "name": "Salmon", "category": 0, "isTricky": false, "funFact": "Salmon return to the exact stream where they were born to spawn. They don't eat on the journey back." },
+      { "emoji": "🫘", "name": "Lentils", "category": 0, "isTricky": true, "funFact": "Lentils are both protein AND carb — one of the most nutritionally balanced foods on Earth." },
+      { "emoji": "🥜", "name": "Peanuts", "category": 0, "isTricky": true, "funFact": "Technically legumes, not nuts. They grow underground and are packed with protein and fat." },
+      { "emoji": "🧀", "name": "Cheese", "category": 0, "isTricky": false, "funFact": "It takes roughly 10 pounds of milk to make 1 pound of cheese." },
+      { "emoji": "🍖", "name": "Chicken", "category": 0, "isTricky": false, "funFact": "Chickens outnumber humans 3 to 1. There are about 23 billion on Earth at any given time." },
+      { "emoji": "🍚", "name": "Rice", "category": 1, "isTricky": false, "funFact": "Rice feeds more humans than any other food on Earth. Half the world's population eats it daily." },
+      { "emoji": "🍝", "name": "Pasta", "category": 1, "isTricky": false, "funFact": "Italians consume over 50 pounds of pasta per person per year." },
+      { "emoji": "🥔", "name": "Potato", "category": 1, "isTricky": false, "funFact": "Potatoes kept the Irish alive for centuries — and their failure caused the worst famine in European history." },
+      { "emoji": "🍌", "name": "Banana", "category": 1, "isTricky": true, "funFact": "Bananas are 22% carbohydrate by weight and were once prescribed as food for celiacs." },
+      { "emoji": "🫓", "name": "Bread", "category": 1, "isTricky": false, "funFact": "The oldest bread was baked 14,400 years ago in Jordan — thousands of years before agriculture." },
+      { "emoji": "🌾", "name": "Quinoa", "category": 0, "isTricky": true, "funFact": "A complete protein masquerading as a grain — quinoa is actually a seed with all essential amino acids." },
+      { "emoji": "🫘", "name": "Black Beans", "category": 0, "isTricky": true, "funFact": "Like lentils, beans contain both significant protein and carbohydrates — nature's dual-class food." },
+      { "emoji": "🥐", "name": "Croissant", "category": 1, "isTricky": false, "funFact": "A good croissant has 729 layers of dough and butter — the result of folding it 6 times." },
+      { "emoji": "🍤", "name": "Shrimp", "category": 0, "isTricky": false, "funFact": "Shrimp hearts are in their heads. When you twist off the head, you're removing their cardiovascular system." }
+    ]
+  },
+  {
+    "id": "above-below",
+    "name": "Above or Below Ground?",
+    "categories": ["☀️ Above Ground", "🌱 Below Ground"],
+    "ingredients": [
+      { "emoji": "🥕", "name": "Carrot", "category": 1, "isTricky": false, "funFact": "We eat the taproot, which can grow up to 3 feet deep in loose soil." },
+      { "emoji": "🧅", "name": "Onion", "category": 1, "isTricky": false, "funFact": "An onion is a bulb — a compressed stem surrounded by modified leaves, all underground." },
+      { "emoji": "🥔", "name": "Potato", "category": 1, "isTricky": false, "funFact": "Potatoes are tubers — swollen underground stems, not roots." },
+      { "emoji": "🫚", "name": "Ginger", "category": 1, "isTricky": false, "funFact": "Ginger is a rhizome — a horizontal underground stem that sends up leafy shoots." },
+      { "emoji": "🌾", "name": "Wheat", "category": 0, "isTricky": false, "funFact": "We eat the seed heads, which grow atop stalks up to 4 feet tall." },
+      { "emoji": "🫐", "name": "Blueberries", "category": 0, "isTricky": false, "funFact": "Blueberry bushes can live over 50 years and grow taller than a person." },
+      { "emoji": "🍓", "name": "Strawberry", "category": 0, "isTricky": false, "funFact": "Strawberries grow low but above the soil. Their 'seeds' are technically fruits — the red part is swollen stem tissue." },
+      { "emoji": "🧄", "name": "Garlic", "category": 1, "isTricky": false, "funFact": "Garlic bulbs grow entirely underground. The green shoots above are edible too — called garlic scapes." },
+      { "emoji": "🫛", "name": "Peas", "category": 0, "isTricky": false, "funFact": "Pea plants climb upward using tendrils. They're one of humanity's oldest cultivated plants." },
+      { "emoji": "🍠", "name": "Sweet Potato", "category": 1, "isTricky": false, "funFact": "The sweet potato stores energy as sugar in its root — that's why it's sweet." },
+      { "emoji": "🌽", "name": "Corn", "category": 0, "isTricky": false, "funFact": "Corn grows on a stalk that can reach 10 feet tall. Each ear is surrounded by layers of protective husks." },
+      { "emoji": "🫚", "name": "Turmeric", "category": 1, "isTricky": false, "funFact": "Like ginger, turmeric is a rhizome. It stains everything it touches a deep, permanent yellow." },
+      { "emoji": "🥦", "name": "Broccoli", "category": 0, "isTricky": false, "funFact": "Broccoli is a cultivated form of wild cabbage, and we eat its flowering head before it blooms." },
+      { "emoji": "🌰", "name": "Truffle", "category": 1, "isTricky": false, "funFact": "Truffles grow underground near tree roots in a symbiotic relationship. They can't be farmed conventionally." },
+      { "emoji": "🌿", "name": "Parsley", "category": 0, "isTricky": false, "funFact": "Parsley grows above ground, but its taproot is also edible — a lesser-known fact about this common herb." }
+    ]
+  },
+  {
+    "id": "fridge-pantry",
+    "name": "Fridge or Pantry?",
+    "categories": ["🧊 Fridge", "🫙 Pantry"],
+    "ingredients": [
+      { "emoji": "🧈", "name": "Butter", "category": 0, "isTricky": true, "funFact": "In France, butter is often kept at room temperature — soft, spreadable, and fine for days." },
+      { "emoji": "🥚", "name": "Eggs", "category": 0, "isTricky": true, "funFact": "The US washes eggs (removing protective coating), requiring fridge storage. Europe doesn't — eggs stay on the counter." },
+      { "emoji": "🍅", "name": "Tomatoes", "category": 1, "isTricky": true, "funFact": "Refrigerating tomatoes halts the enzymes that create flavor. Cold tomatoes taste like almost nothing." },
+      { "emoji": "🧅", "name": "Onions", "category": 1, "isTricky": false, "funFact": "Onions stored in the fridge absorb odors and become soft. They're best kept in a cool, dark, dry place." },
+      { "emoji": "🍯", "name": "Honey", "category": 1, "isTricky": false, "funFact": "Honey never spoils. Archaeologists found 3,000-year-old honey in Egyptian tombs — still edible." },
+      { "emoji": "🥫", "name": "Soy Sauce", "category": 1, "isTricky": true, "funFact": "Unopened soy sauce doesn't need refrigeration. Once opened, the fridge extends its flavor for years." },
+      { "emoji": "🧀", "name": "Hard Cheese", "category": 0, "isTricky": false, "funFact": "Hard cheese like Parmesan can last months in the fridge — and actually improves over time." },
+      { "emoji": "🫒", "name": "Olive Oil", "category": 1, "isTricky": false, "funFact": "Olive oil solidifies in the fridge. It's best stored at room temperature, away from light and heat." },
+      { "emoji": "🌶️", "name": "Hot Sauce", "category": 1, "isTricky": true, "funFact": "The vinegar and capsaicin in hot sauce are natural preservatives — it's shelf-stable for years." },
+      { "emoji": "🍞", "name": "Bread", "category": 1, "isTricky": true, "funFact": "Fridges speed up bread staling. Bread stored at room temperature or frozen stays better than refrigerated." },
+      { "emoji": "🥜", "name": "Nut Butter", "category": 1, "isTricky": false, "funFact": "Commercial nut butters are fine in the pantry. Natural (no additives) varieties need refrigeration after opening." },
+      { "emoji": "🍋", "name": "Lemons", "category": 0, "isTricky": true, "funFact": "Lemons last 5x longer in the fridge. But they need to be at room temperature to release maximum juice." },
+      { "emoji": "🫘", "name": "Canned Beans", "category": 1, "isTricky": false, "funFact": "Sealed cans are shelf-stable for years. Once opened, beans go in the fridge and last about 5 days." },
+      { "emoji": "🍫", "name": "Chocolate", "category": 1, "isTricky": false, "funFact": "Chocolate develops 'bloom' (white streaks) if refrigerated. Store at cool room temperature for best texture." },
+      { "emoji": "🥕", "name": "Carrots", "category": 0, "isTricky": false, "funFact": "Carrots lose moisture and flavor quickly at room temperature. Cold and humid is their happy place." }
+    ]
+  }
+]

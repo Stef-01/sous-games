@@ -1,0 +1,153 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Caprese",
+    "description": "Plate a simple caprese salad with balance and elegance",
+    "components": [
+      { "id": "tomato1", "emoji": "🍅", "name": "Tomato slice", "color": "#E53E3E" },
+      { "id": "tomato2", "emoji": "🍅", "name": "Tomato slice", "color": "#E53E3E" },
+      { "id": "mozzarella1", "emoji": "⬜", "name": "Mozzarella", "color": "#F7FAFC" },
+      { "id": "mozzarella2", "emoji": "⬜", "name": "Mozzarella", "color": "#F7FAFC" },
+      { "id": "basil1", "emoji": "🌿", "name": "Basil leaf", "color": "#276749" },
+      { "id": "basil2", "emoji": "🌿", "name": "Basil leaf", "color": "#276749" },
+      { "id": "oil", "emoji": "🫒", "name": "Olive oil drizzle", "color": "#D69E2E" }
+    ],
+    "chefTip": "Alternate tomato and mozzarella in a circular pattern, basil leaves tucked between each pair. Drizzle oil last.",
+    "idealLayout": "Circular alternating pattern with basil accents"
+  },
+  {
+    "id": 2,
+    "name": "Breakfast Bowl",
+    "description": "Build a balanced, colorful breakfast bowl",
+    "components": [
+      { "id": "eggs", "emoji": "🍳", "name": "Fried egg", "color": "#F6E05E" },
+      { "id": "avocado", "emoji": "🥑", "name": "Avocado slices", "color": "#38A169" },
+      { "id": "tomato", "emoji": "🍅", "name": "Cherry tomatoes", "color": "#E53E3E" },
+      { "id": "toast", "emoji": "🍞", "name": "Toast corner", "color": "#B7791F" },
+      { "id": "herbs", "emoji": "🌿", "name": "Fresh herbs", "color": "#276749" },
+      { "id": "salt", "emoji": "🧂", "name": "Salt flakes", "color": "#E2E8F0" }
+    ],
+    "chefTip": "Place egg off-center. Fan avocado to one side. Scatter tomatoes to fill negative space without crowding.",
+    "idealLayout": "Egg slightly off-center with vegetables fanned around it"
+  },
+  {
+    "id": 3,
+    "name": "Sushi Platter",
+    "description": "Arrange sushi pieces with precision and spacing",
+    "components": [
+      { "id": "salmon1", "emoji": "🍣", "name": "Salmon nigiri", "color": "#FC8181" },
+      { "id": "salmon2", "emoji": "🍣", "name": "Salmon nigiri", "color": "#FC8181" },
+      { "id": "tuna1", "emoji": "🍱", "name": "Tuna roll", "color": "#E53E3E" },
+      { "id": "tuna2", "emoji": "🍱", "name": "Tuna roll", "color": "#E53E3E" },
+      { "id": "ginger", "emoji": "🫚", "name": "Pickled ginger", "color": "#FBB6CE" },
+      { "id": "wasabi", "emoji": "🟢", "name": "Wasabi", "color": "#276749" }
+    ],
+    "chefTip": "Group by type in a diagonal line. Leave white space — sushi looks better uncrowded. Ginger and wasabi on the side.",
+    "idealLayout": "Diagonal line of pieces with condiments clustered at one edge"
+  },
+  {
+    "id": 4,
+    "name": "Summer Salad",
+    "description": "Build a vibrant composed salad",
+    "components": [
+      { "id": "greens", "emoji": "🥬", "name": "Salad greens", "color": "#276749" },
+      { "id": "strawberry", "emoji": "🍓", "name": "Strawberries", "color": "#E53E3E" },
+      { "id": "cucumber", "emoji": "🥒", "name": "Cucumber coins", "color": "#38A169" },
+      { "id": "feta", "emoji": "🧀", "name": "Feta crumbles", "color": "#F7FAFC" },
+      { "id": "walnut", "emoji": "🌰", "name": "Candied walnuts", "color": "#975A16" },
+      { "id": "dressing", "emoji": "🍋", "name": "Lemon dressing", "color": "#F6E05E" }
+    ],
+    "chefTip": "Greens as the base, then work from largest to smallest. Drizzle dressing in a zig-zag from a height for visual interest.",
+    "idealLayout": "Greens base with toppings arranged by color quadrant"
+  },
+  {
+    "id": 5,
+    "name": "Tapas Trio",
+    "description": "Arrange three small bites for sharing",
+    "components": [
+      { "id": "bread1", "emoji": "🍞", "name": "Crostini", "color": "#B7791F" },
+      { "id": "bread2", "emoji": "🍞", "name": "Crostini", "color": "#B7791F" },
+      { "id": "hummus", "emoji": "🟡", "name": "Hummus dollop", "color": "#D69E2E" },
+      { "id": "olive1", "emoji": "🫒", "name": "Olive", "color": "#276749" },
+      { "id": "olive2", "emoji": "🫒", "name": "Olive", "color": "#276749" },
+      { "id": "pepper", "emoji": "🌶️", "name": "Roasted pepper", "color": "#FC8181" }
+    ],
+    "chefTip": "Use the rule of odds — three groupings feel more natural than two or four. Leave breathing room between each bite.",
+    "idealLayout": "Three distinct clusters evenly spaced on the plate"
+  },
+  {
+    "id": 6,
+    "name": "Dessert Elegance",
+    "description": "Plate a refined dessert composition",
+    "components": [
+      { "id": "cake", "emoji": "🎂", "name": "Cake slice", "color": "#9C4221" },
+      { "id": "cream", "emoji": "🍦", "name": "Whipped cream", "color": "#F7FAFC" },
+      { "id": "berry1", "emoji": "🫐", "name": "Blueberry", "color": "#553C9A" },
+      { "id": "berry2", "emoji": "🍓", "name": "Strawberry", "color": "#E53E3E" },
+      { "id": "sauce", "emoji": "🍯", "name": "Coulis drizzle", "color": "#E53E3E" },
+      { "id": "mint", "emoji": "🌿", "name": "Mint sprig", "color": "#276749" }
+    ],
+    "chefTip": "Off-center cake placement creates drama. Sauce in a sweeping arc. Cream beside, not on top. One herb sprig for height.",
+    "idealLayout": "Cake left-of-center, sauce arc to the right, cream and berries filling negative space"
+  },
+  {
+    "id": 7,
+    "name": "Steak Night",
+    "description": "Plate a restaurant-quality main course",
+    "components": [
+      { "id": "steak", "emoji": "🥩", "name": "Steak", "color": "#9C4221" },
+      { "id": "potato", "emoji": "🍠", "name": "Roasted potatoes", "color": "#D69E2E" },
+      { "id": "asparagus1", "emoji": "🌱", "name": "Asparagus", "color": "#276749" },
+      { "id": "asparagus2", "emoji": "🌱", "name": "Asparagus", "color": "#276749" },
+      { "id": "sauce", "emoji": "🟤", "name": "Jus pool", "color": "#6B3A0A" },
+      { "id": "herb", "emoji": "🌿", "name": "Herb garnish", "color": "#276749" }
+    ],
+    "chefTip": "Protein takes the lead position. Sauce pooled beneath or beside, never drowning. Stack for height, lean for drama.",
+    "idealLayout": "Steak as anchor, sides flanking, sauce as base pool, herb sprig as crown"
+  },
+  {
+    "id": 8,
+    "name": "Mezze Spread",
+    "description": "Arrange a vibrant Middle Eastern mezze",
+    "components": [
+      { "id": "hummus", "emoji": "🟡", "name": "Hummus", "color": "#D69E2E" },
+      { "id": "falafel1", "emoji": "🟤", "name": "Falafel", "color": "#975A16" },
+      { "id": "falafel2", "emoji": "🟤", "name": "Falafel", "color": "#975A16" },
+      { "id": "pita", "emoji": "🫓", "name": "Pita wedge", "color": "#ECC94B" },
+      { "id": "cucumber", "emoji": "🥒", "name": "Cucumber", "color": "#38A169" },
+      { "id": "pomegranate", "emoji": "🔴", "name": "Pomegranate seeds", "color": "#E53E3E" }
+    ],
+    "chefTip": "Hummus as the centerpiece, dragged and swooped with the back of a spoon. Elements radiating outward like a compass.",
+    "idealLayout": "Hummus in center with other elements radiating around it"
+  },
+  {
+    "id": 9,
+    "name": "Ramen Bowl",
+    "description": "Compose a beautiful ramen bowl",
+    "components": [
+      { "id": "noodles", "emoji": "🍜", "name": "Ramen noodles", "color": "#D69E2E" },
+      { "id": "egg", "emoji": "🥚", "name": "Soft-boiled egg", "color": "#F6E05E" },
+      { "id": "nori", "emoji": "🟫", "name": "Nori sheet", "color": "#1A202C" },
+      { "id": "chashu", "emoji": "🥩", "name": "Chashu pork", "color": "#9C4221" },
+      { "id": "green-onion", "emoji": "🌿", "name": "Green onion", "color": "#276749" },
+      { "id": "bamboo", "emoji": "🟡", "name": "Bamboo shoots", "color": "#ECC94B" }
+    ],
+    "chefTip": "Noodles form the base. Each topping gets its own arc of the bowl. The half-egg shows its jammy center. Nori stands upright.",
+    "idealLayout": "Noodles as base, toppings in separate sections around the bowl like a color wheel"
+  },
+  {
+    "id": 10,
+    "name": "Cheese Board",
+    "description": "Arrange an inviting cheese and charcuterie selection",
+    "components": [
+      { "id": "brie", "emoji": "🧀", "name": "Brie wedge", "color": "#F7FAFC" },
+      { "id": "cheddar", "emoji": "🟧", "name": "Cheddar cubes", "color": "#DD6B20" },
+      { "id": "cracker1", "emoji": "🫓", "name": "Cracker", "color": "#ECC94B" },
+      { "id": "cracker2", "emoji": "🫓", "name": "Cracker", "color": "#ECC94B" },
+      { "id": "grape", "emoji": "🍇", "name": "Grapes", "color": "#553C9A" },
+      { "id": "jam", "emoji": "🫙", "name": "Fig jam", "color": "#9C4221" }
+    ],
+    "chefTip": "Cheeses anchor opposite ends of the board. Fill the middle with crackers in a fan. Grapes cascade in clusters. Jam in a small pool.",
+    "idealLayout": "Cheeses at ends with crackers fanned in between, grapes and jam filling gaps"
+  }
+]
