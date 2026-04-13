@@ -1,0 +1,44 @@
+# Sous Games — Cursor AI Rules
+
+## What is Sous Games
+Food-literacy game arcade built on the Sous design system. Each game teaches a cooking concept through play.
+
+## Tech Stack
+- Next.js 16 (App Router), TypeScript, React 19
+- Tailwind CSS 4, Framer Motion (animations), Zustand (state)
+- No backend — all client-side. localStorage for scores and progress.
+
+## Design System
+- **Backgrounds:** cream (`#FFF8F0` or similar warm off-white)
+- **Accents:** green (Sous brand green for CTAs and highlights)
+- **Font:** Arial (system font, no custom loading)
+- **Motion:** Framer Motion for all transitions and feedback animations
+- **Mobile-first** — design at 375px width, scale up
+
+## Structure
+```
+src/app/
+  page.tsx          # Game hub / home screen
+  flavor-pairs/     # Flavor pairing game
+  plate-it-up/      # Plating game
+  speed-chop/       # Speed/timing game
+  whats-cooking/    # Identification game
+```
+
+## Rules
+1. Each game is its own route under `src/app/`
+2. Mobile-first at 375px — all CTAs visible without scrolling
+3. Framer Motion for all animations (no CSS keyframes)
+4. localStorage for scores — no backend, no auth
+5. One primary action per screen
+6. No external image URLs — use emoji or inline SVG
+
+## Next.js Note
+This uses Next.js 16 — check `node_modules/next/dist/docs/` for any API questions. Some conventions differ from earlier versions.
+
+## Commands
+```
+pnpm dev    # localhost:3000
+pnpm build  # must pass before commit
+pnpm lint   # eslint check
+```
